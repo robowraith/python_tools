@@ -1,0 +1,106 @@
+---
+
+# Configuration to set up workspaces for the window manager i3
+# workspaceX: (Title of the workspace)
+#   description: Text listed in Rofi
+#   working_directory: Where the workspace should start
+#   identifier: Number and name of the workspace
+#   layout_name: Layout of the workspace
+#   apps: List of apps that should be opened in the workspace
+#     command: Command to be run
+#     run_in_kitty: true or false
+#     working_directory: Working directory for the command
+#     title: Title of the window
+
+lf: &lf
+  - command: "/usr/bin/lf"
+    run_in_kitty: True
+    working_directory: "none"
+
+lg: &lg
+  - command: "/usr/bin/lazygit"
+    run_in_kitty: True
+    working_directory: "none"
+
+coding_apps: &coding_apps
+  apps:
+    - <<: *lf
+      title: "workspace_coding"
+      primary_app: True
+    - <<: *lg
+      title: "lazygit_coding"
+    - command: "/usr/bin/kitty"
+      run_in_kitty: False
+      working_directory: "none"
+      title: "terminal_coding"
+
+workspaces:
+  ansible:
+    description: "Ansible on ws8"
+    working_directory: "/home/joachim/code/ansible"
+    identifier: "8:Ansible"
+    layout_name: "ws_ansible"
+    apps:
+      - <<: *lf
+        title: "workspace_ansible"
+        primary_app: True
+      - <<: *lg
+        title: "lazygit_ansible"
+      - command: "/usr/bin/docker compose run --rm -it -w /workspace ansible /usr/bin/fish"
+        run_in_kitty: True
+        working_directory: "none"
+        title: "devcontainer_ansible"
+      - command: "/usr/bin/kitty"
+        run_in_kitty: False
+        working_directory: "/home/joachim/code/ansible/vagrant"
+        title: "vagrant_ansible"
+  puppet:
+    description: "Puppet on ws7"
+    working_directory: "/home/joachim/code/puppet_files/environments/production"
+    identifier: "7:Puppet"
+    layout_name: "ws_puppet"
+    apps:
+      - <<: *lf
+        title: "workspace_puppet"
+        primary_app: True
+      - <<: *lg
+        title: "lazygit_puppet"
+      - command: "/usr/bin/ssh db2"
+        run_in_kitty: True
+        working_directory: "none"
+        title: "ssh_puppet"
+  config:
+    description: "Config files on ws4"
+    working_directory: "/home/joachim/.config"
+    identifier: "4:Editor"
+    layout_name: "ws_config"
+    apps:
+      - <<: *lf
+        title: "workspace_config"
+        primary_app: True
+      - command: "/usr/bin/lazygit"
+        run_in_kitty: True
+        working_directory: "/home/joachim/.local/share/chezmoi"
+        title: "lazygit_config"
+      - command: "/usr/bin/kitty"
+        run_in_kitty: False
+        working_directory: "none"
+        title: "terminal_config"
+  detectorium:
+    description: "Detectorium on ws4"
+    working_directory: "/home/joachim/Privat/code/detectorium_python"
+    identifier: "4:Editor"
+    layout_name: "ws_coding"
+    <<: *coding_apps
+  python:
+    description: "Python on ws4"
+    working_directory: "/home/joachim/Privat/code/python_tools"
+    identifier: "4:Editor"
+    layout_name: "ws_coding"
+    <<: *coding_apps
+  qmk:
+    description: "QMK on ws4"
+    working_directory: "/home/joachim/Privat/code/qmk_firmware"
+    identifier: "4:Editor"
+    layout_name: "ws_coding"
+    <<: *coding_apps
