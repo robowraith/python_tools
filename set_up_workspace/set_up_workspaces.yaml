@@ -26,7 +26,6 @@ coding_apps: &coding_apps
   apps:
     - <<: *lf
       title: "workspace_coding"
-      primary_app: True
     - <<: *lg
       title: "lazygit_coding"
     - command: "/usr/bin/kitty"
@@ -36,17 +35,17 @@ coding_apps: &coding_apps
 
 workspaces:
   ansible:
-    description: "Ansible on ws8"
+    description: "Ansible on ws7"
     working_directory: "/home/joachim/code/ansible"
-    identifier: "8:Ansible"
+    identifier: "7"
     layout_name: "ws_ansible"
+    primary_app: "workspace_ansible"
     apps:
       - <<: *lf
         title: "workspace_ansible"
-        primary_app: True
       - <<: *lg
         title: "lazygit_ansible"
-      - command: "/usr/bin/docker compose run --rm -it -w /workspace ansible /usr/bin/fish"
+      - command: "~/.local/bin/start_devcontainer.fish"
         run_in_kitty: True
         working_directory: "none"
         title: "devcontainer_ansible"
@@ -54,30 +53,60 @@ workspaces:
         run_in_kitty: False
         working_directory: "/home/joachim/code/ansible/vagrant"
         title: "vagrant_ansible"
+      - command: "/usr/bin/kitty"
+        run_in_kitty: False
+        working_directory: "none"
+        title: "k9s_ansible"
+  ansible_vscode:
+    description: "Ansible in VSCode on ws7"
+    working_directory: "/home/joachim/code/ansible"
+    identifier: "7"
+    layout_name: "ws_ansible_vscode"
+    primary_app: "vscode_ansible"
+    apps:
+      - command: "/usr/bin/code"
+        run_in_kitty: False
+        working_directory: "none"
+        title: "vscode_ansible"
   puppet:
     description: "Puppet on ws7"
     working_directory: "/home/joachim/code/puppet_files/environments/production"
-    identifier: "7:Puppet"
+    identifier: "7"
     layout_name: "ws_puppet"
+    primary_app: "workspace_puppet"
     apps:
       - <<: *lf
         title: "workspace_puppet"
-        primary_app: True
       - <<: *lg
         title: "lazygit_puppet"
-      - command: "/usr/bin/ssh db2"
-        run_in_kitty: True
+      - command: "/usr/bin/alacritty"
+        run_in_kitty: False
         working_directory: "none"
         title: "ssh_puppet"
+  ansible-playbook-wrapper:
+    description: "APW development on ws7"
+    working_directory: "/home/joachim/code/ansible-playbook-wrapper"
+    identifier: "7"
+    layout_name: "ws_apw"
+    primary_app: "workspace_apw"
+    apps:
+      - <<: *lf
+        title: "workspace_apw"
+      - <<: *lg
+        title: "lazygit_apw"
+      - command: "/usr/bin/kitty"
+        run_in_kitty: False
+        working_directory: "none"
+        title: "console_apw"
   config:
-    description: "Config files on ws4"
+    description: "Config files on ws1"
     working_directory: "/home/joachim/.config"
-    identifier: "4:Editor"
+    identifier: "1"
     layout_name: "ws_config"
+    primary_app: "workspace_config"
     apps:
       - <<: *lf
         title: "workspace_config"
-        primary_app: True
       - command: "/usr/bin/lazygit"
         run_in_kitty: True
         working_directory: "/home/joachim/.local/share/chezmoi"
@@ -87,20 +116,23 @@ workspaces:
         working_directory: "none"
         title: "terminal_config"
   detectorium:
-    description: "Detectorium on ws4"
+    description: "Detectorium on ws1"
     working_directory: "/home/joachim/Privat/code/detectorium_python"
-    identifier: "4:Editor"
+    identifier: "1"
     layout_name: "ws_coding"
+    primary_app: "workspace_coding"
     <<: *coding_apps
   python:
-    description: "Python on ws4"
+    description: "Python on ws1"
     working_directory: "/home/joachim/Privat/code/python_tools"
-    identifier: "4:Editor"
+    identifier: "1"
     layout_name: "ws_coding"
+    primary_app: "workspace_coding"
     <<: *coding_apps
   qmk:
-    description: "QMK on ws4"
+    description: "QMK on ws1"
     working_directory: "/home/joachim/Privat/code/qmk_firmware"
-    identifier: "4:Editor"
+    identifier: "1"
     layout_name: "ws_coding"
+    primary_app: "workspace_coding"
     <<: *coding_apps
