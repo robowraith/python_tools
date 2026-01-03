@@ -1,0 +1,2591 @@
+{
+    "id": 108352941183648,
+    "type": "root",
+    "orientation": "horizontal",
+    "scratchpad_state": "none",
+    "percent": null,
+    "urgent": false,
+    "marks": [],
+    "focused": false,
+    "layout": "splith",
+    "workspace_layout": "default",
+    "last_split_layout": "splith",
+    "border": "pixel",
+    "current_border_width": -1,
+    "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 5280,
+        "height": 2850
+    },
+    "deco_rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+    },
+    "window_rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+    },
+    "geometry": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+    },
+    "name": "root",
+    "window_icon_padding": -1,
+    "window": null,
+    "window_type": null,
+    "nodes": [
+        {
+            "id": 108352941150784,
+            "type": "output",
+            "orientation": "none",
+            "scratchpad_state": "none",
+            "percent": 0.25,
+            "urgent": false,
+            "marks": [],
+            "focused": false,
+            "layout": "output",
+            "workspace_layout": "default",
+            "last_split_layout": "splith",
+            "border": "pixel",
+            "current_border_width": -1,
+            "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 80640,
+                "height": 268800
+            },
+            "deco_rect": {
+                "x": 0,
+                "y": 0,
+                "width": 0,
+                "height": 0
+            },
+            "window_rect": {
+                "x": 0,
+                "y": 0,
+                "width": 0,
+                "height": 0
+            },
+            "geometry": {
+                "x": 0,
+                "y": 0,
+                "width": 0,
+                "height": 0
+            },
+            "name": "__i3",
+            "window_icon_padding": -1,
+            "window": null,
+            "window_type": null,
+            "nodes": [
+                {
+                    "id": 108352941151264,
+                    "type": "con",
+                    "orientation": "horizontal",
+                    "scratchpad_state": "none",
+                    "percent": null,
+                    "urgent": false,
+                    "marks": [],
+                    "focused": false,
+                    "output": "__i3",
+                    "layout": "splith",
+                    "workspace_layout": "default",
+                    "last_split_layout": "splith",
+                    "border": "pixel",
+                    "current_border_width": -1,
+                    "rect": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "deco_rect": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "window_rect": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "geometry": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "name": "content",
+                    "window_icon_padding": -1,
+                    "window": null,
+                    "window_type": null,
+                    "nodes": [
+                        {
+                            "id": 108352941190512,
+                            "type": "workspace",
+                            "orientation": "none",
+                            "scratchpad_state": "none",
+                            "percent": null,
+                            "urgent": false,
+                            "marks": [],
+                            "focused": false,
+                            "output": "__i3",
+                            "layout": "splith",
+                            "workspace_layout": "default",
+                            "last_split_layout": "splith",
+                            "border": "pixel",
+                            "current_border_width": -1,
+                            "rect": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 0,
+                                "height": 0
+                            },
+                            "deco_rect": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 0,
+                                "height": 0
+                            },
+                            "window_rect": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 0,
+                                "height": 0
+                            },
+                            "geometry": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 0,
+                                "height": 0
+                            },
+                            "name": "__i3_scratch",
+                            "window_icon_padding": -1,
+                            "num": -1,
+                            "gaps": {
+                                "inner": 0,
+                                "outer": 0,
+                                "top": 0,
+                                "right": 0,
+                                "bottom": 0,
+                                "left": 0
+                            },
+                            "window": null,
+                            "window_type": null,
+                            "nodes": [],
+                            "floating_nodes": [
+                                {
+                                    "id": 108352941267520,
+                                    "type": "floating_con",
+                                    "orientation": "horizontal",
+                                    "scratchpad_state": "changed",
+                                    "percent": null,
+                                    "urgent": false,
+                                    "marks": [],
+                                    "focused": false,
+                                    "output": "__i3",
+                                    "layout": "splith",
+                                    "workspace_layout": "default",
+                                    "last_split_layout": "splith",
+                                    "border": "pixel",
+                                    "current_border_width": -1,
+                                    "rect": {
+                                        "x": -640,
+                                        "y": -380,
+                                        "width": 1280,
+                                        "height": 760
+                                    },
+                                    "deco_rect": {
+                                        "x": 0,
+                                        "y": 0,
+                                        "width": 0,
+                                        "height": 0
+                                    },
+                                    "window_rect": {
+                                        "x": 0,
+                                        "y": 0,
+                                        "width": 0,
+                                        "height": 0
+                                    },
+                                    "geometry": {
+                                        "x": 0,
+                                        "y": 0,
+                                        "width": 0,
+                                        "height": 0
+                                    },
+                                    "name": null,
+                                    "window_icon_padding": -1,
+                                    "window": null,
+                                    "window_type": null,
+                                    "nodes": [
+                                        {
+                                            "id": 108352941245040,
+                                            "type": "con",
+                                            "orientation": "none",
+                                            "scratchpad_state": "none",
+                                            "percent": 1.0,
+                                            "urgent": false,
+                                            "marks": [
+                                                "scratchpass"
+                                            ],
+                                            "focused": false,
+                                            "output": "__i3",
+                                            "layout": "splith",
+                                            "workspace_layout": "default",
+                                            "last_split_layout": "splith",
+                                            "border": "pixel",
+                                            "current_border_width": 5,
+                                            "rect": {
+                                                "x": 1280,
+                                                "y": 610,
+                                                "width": 1280,
+                                                "height": 760
+                                            },
+                                            "deco_rect": {
+                                                "x": 0,
+                                                "y": 0,
+                                                "width": 0,
+                                                "height": 0
+                                            },
+                                            "window_rect": {
+                                                "x": 5,
+                                                "y": 5,
+                                                "width": 1270,
+                                                "height": 750
+                                            },
+                                            "geometry": {
+                                                "x": 0,
+                                                "y": 0,
+                                                "width": 800,
+                                                "height": 600
+                                            },
+                                            "name": "Joachim_privat - KeePassXC",
+                                            "window_icon_padding": -1,
+                                            "window": 18874374,
+                                            "window_type": "normal",
+                                            "window_properties": {
+                                                "class": "KeePassXC",
+                                                "instance": "keepassxc",
+                                                "machine": "42he-Infinitybook",
+                                                "title": "Joachim_privat - KeePassXC",
+                                                "transient_for": null
+                                            },
+                                            "nodes": [],
+                                            "floating_nodes": [],
+                                            "focus": [],
+                                            "fullscreen_mode": 0,
+                                            "sticky": false,
+                                            "floating": "user_on",
+                                            "swallows": []
+                                        }
+                                    ],
+                                    "floating_nodes": [],
+                                    "focus": [
+                                        108352941245040
+                                    ],
+                                    "fullscreen_mode": 0,
+                                    "sticky": false,
+                                    "floating": "auto_off",
+                                    "swallows": []
+                                },
+                                {
+                                    "id": 108352941865616,
+                                    "type": "floating_con",
+                                    "orientation": "horizontal",
+                                    "scratchpad_state": "fresh",
+                                    "percent": null,
+                                    "urgent": false,
+                                    "marks": [],
+                                    "focused": false,
+                                    "output": "__i3",
+                                    "layout": "splith",
+                                    "workspace_layout": "default",
+                                    "last_split_layout": "splith",
+                                    "border": "pixel",
+                                    "current_border_width": -1,
+                                    "rect": {
+                                        "x": -960,
+                                        "y": -600,
+                                        "width": 1920,
+                                        "height": 1200
+                                    },
+                                    "deco_rect": {
+                                        "x": 0,
+                                        "y": 0,
+                                        "width": 0,
+                                        "height": 0
+                                    },
+                                    "window_rect": {
+                                        "x": 0,
+                                        "y": 0,
+                                        "width": 0,
+                                        "height": 0
+                                    },
+                                    "geometry": {
+                                        "x": 0,
+                                        "y": 0,
+                                        "width": 0,
+                                        "height": 0
+                                    },
+                                    "name": null,
+                                    "window_icon_padding": -1,
+                                    "window": null,
+                                    "window_type": null,
+                                    "nodes": [
+                                        {
+                                            "id": 108352941857568,
+                                            "type": "con",
+                                            "orientation": "none",
+                                            "scratchpad_state": "none",
+                                            "percent": 1.0,
+                                            "urgent": false,
+                                            "marks": [
+                                                "scracthaichat"
+                                            ],
+                                            "focused": false,
+                                            "output": "__i3",
+                                            "layout": "splith",
+                                            "workspace_layout": "default",
+                                            "last_split_layout": "splith",
+                                            "border": "pixel",
+                                            "current_border_width": 5,
+                                            "rect": {
+                                                "x": 960,
+                                                "y": 390,
+                                                "width": 1920,
+                                                "height": 1200
+                                            },
+                                            "deco_rect": {
+                                                "x": 0,
+                                                "y": 0,
+                                                "width": 0,
+                                                "height": 0
+                                            },
+                                            "window_rect": {
+                                                "x": 5,
+                                                "y": 5,
+                                                "width": 1910,
+                                                "height": 1190
+                                            },
+                                            "geometry": {
+                                                "x": 0,
+                                                "y": 0,
+                                                "width": 1390,
+                                                "height": 890
+                                            },
+                                            "name": "AI-Chat",
+                                            "window_icon_padding": -1,
+                                            "window": 100663310,
+                                            "window_type": "normal",
+                                            "window_properties": {
+                                                "class": "kitty",
+                                                "instance": "kitty",
+                                                "machine": "42he-Infinitybook",
+                                                "title": "AI-Chat",
+                                                "transient_for": null
+                                            },
+                                            "nodes": [],
+                                            "floating_nodes": [],
+                                            "focus": [],
+                                            "fullscreen_mode": 0,
+                                            "sticky": false,
+                                            "floating": "user_on",
+                                            "swallows": []
+                                        }
+                                    ],
+                                    "floating_nodes": [],
+                                    "focus": [
+                                        108352941857568
+                                    ],
+                                    "fullscreen_mode": 0,
+                                    "sticky": false,
+                                    "floating": "auto_off",
+                                    "swallows": []
+                                },
+                                {
+                                    "id": 108352941853680,
+                                    "type": "floating_con",
+                                    "orientation": "horizontal",
+                                    "scratchpad_state": "changed",
+                                    "percent": null,
+                                    "urgent": false,
+                                    "marks": [],
+                                    "focused": false,
+                                    "output": "__i3",
+                                    "layout": "splith",
+                                    "workspace_layout": "default",
+                                    "last_split_layout": "splith",
+                                    "border": "pixel",
+                                    "current_border_width": -1,
+                                    "rect": {
+                                        "x": -700,
+                                        "y": -450,
+                                        "width": 1400,
+                                        "height": 900
+                                    },
+                                    "deco_rect": {
+                                        "x": 0,
+                                        "y": 0,
+                                        "width": 0,
+                                        "height": 0
+                                    },
+                                    "window_rect": {
+                                        "x": 0,
+                                        "y": 0,
+                                        "width": 0,
+                                        "height": 0
+                                    },
+                                    "geometry": {
+                                        "x": 0,
+                                        "y": 0,
+                                        "width": 0,
+                                        "height": 0
+                                    },
+                                    "name": null,
+                                    "window_icon_padding": -1,
+                                    "window": null,
+                                    "window_type": null,
+                                    "nodes": [
+                                        {
+                                            "id": 108352941838480,
+                                            "type": "con",
+                                            "orientation": "none",
+                                            "scratchpad_state": "none",
+                                            "percent": 1.0,
+                                            "urgent": false,
+                                            "marks": [
+                                                "scratchterm"
+                                            ],
+                                            "focused": false,
+                                            "output": "__i3",
+                                            "layout": "splith",
+                                            "workspace_layout": "default",
+                                            "last_split_layout": "splith",
+                                            "border": "pixel",
+                                            "current_border_width": 5,
+                                            "rect": {
+                                                "x": 1220,
+                                                "y": 540,
+                                                "width": 1400,
+                                                "height": 900
+                                            },
+                                            "deco_rect": {
+                                                "x": 0,
+                                                "y": 0,
+                                                "width": 0,
+                                                "height": 0
+                                            },
+                                            "window_rect": {
+                                                "x": 5,
+                                                "y": 5,
+                                                "width": 1390,
+                                                "height": 890
+                                            },
+                                            "geometry": {
+                                                "x": 0,
+                                                "y": 0,
+                                                "width": 1390,
+                                                "height": 890
+                                            },
+                                            "name": "scratchterm",
+                                            "window_icon_padding": -1,
+                                            "window": 98566158,
+                                            "window_type": "normal",
+                                            "window_properties": {
+                                                "class": "kitty",
+                                                "instance": "kitty",
+                                                "machine": "42he-Infinitybook",
+                                                "title": "scratchterm",
+                                                "transient_for": null
+                                            },
+                                            "nodes": [],
+                                            "floating_nodes": [],
+                                            "focus": [],
+                                            "fullscreen_mode": 0,
+                                            "sticky": false,
+                                            "floating": "user_on",
+                                            "swallows": []
+                                        }
+                                    ],
+                                    "floating_nodes": [],
+                                    "focus": [
+                                        108352941838480
+                                    ],
+                                    "fullscreen_mode": 0,
+                                    "sticky": false,
+                                    "floating": "auto_off",
+                                    "swallows": []
+                                }
+                            ],
+                            "focus": [
+                                108352941267520,
+                                108352941865616,
+                                108352941853680
+                            ],
+                            "fullscreen_mode": 1,
+                            "sticky": false,
+                            "floating": "auto_off",
+                            "swallows": []
+                        }
+                    ],
+                    "floating_nodes": [],
+                    "focus": [
+                        108352941190512
+                    ],
+                    "fullscreen_mode": 0,
+                    "sticky": false,
+                    "floating": "auto_off",
+                    "swallows": []
+                }
+            ],
+            "floating_nodes": [],
+            "focus": [
+                108352941151264
+            ],
+            "fullscreen_mode": 0,
+            "sticky": false,
+            "floating": "auto_off",
+            "swallows": []
+        },
+        {
+            "id": 108352941220576,
+            "type": "output",
+            "orientation": "none",
+            "scratchpad_state": "none",
+            "percent": 0.25,
+            "urgent": false,
+            "marks": [],
+            "focused": false,
+            "layout": "output",
+            "workspace_layout": "default",
+            "last_split_layout": "splith",
+            "border": "pixel",
+            "current_border_width": -1,
+            "rect": {
+                "x": 3840,
+                "y": 0,
+                "width": 1440,
+                "height": 2560
+            },
+            "deco_rect": {
+                "x": 0,
+                "y": 0,
+                "width": 0,
+                "height": 0
+            },
+            "window_rect": {
+                "x": 0,
+                "y": 0,
+                "width": 0,
+                "height": 0
+            },
+            "geometry": {
+                "x": 0,
+                "y": 0,
+                "width": 0,
+                "height": 0
+            },
+            "name": "DP2",
+            "window_icon_padding": -1,
+            "window": null,
+            "window_type": null,
+            "nodes": [
+                {
+                    "id": 108352941223840,
+                    "type": "dockarea",
+                    "orientation": "none",
+                    "scratchpad_state": "none",
+                    "percent": null,
+                    "urgent": false,
+                    "marks": [],
+                    "focused": false,
+                    "output": "DP2",
+                    "layout": "dockarea",
+                    "workspace_layout": "default",
+                    "last_split_layout": "splith",
+                    "border": "pixel",
+                    "current_border_width": -1,
+                    "rect": {
+                        "x": 3840,
+                        "y": 0,
+                        "width": 1440,
+                        "height": 0
+                    },
+                    "deco_rect": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "window_rect": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "geometry": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "name": "topdock",
+                    "window_icon_padding": -1,
+                    "window": null,
+                    "window_type": null,
+                    "nodes": [],
+                    "floating_nodes": [],
+                    "focus": [],
+                    "fullscreen_mode": 0,
+                    "sticky": false,
+                    "floating": "auto_off",
+                    "swallows": [
+                        {
+                            "dock": 2,
+                            "insert_where": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 108352941227248,
+                    "type": "con",
+                    "orientation": "horizontal",
+                    "scratchpad_state": "none",
+                    "percent": null,
+                    "urgent": false,
+                    "marks": [],
+                    "focused": false,
+                    "output": "DP2",
+                    "layout": "splith",
+                    "workspace_layout": "default",
+                    "last_split_layout": "splith",
+                    "border": "pixel",
+                    "current_border_width": -1,
+                    "rect": {
+                        "x": 3840,
+                        "y": 0,
+                        "width": 1440,
+                        "height": 2540
+                    },
+                    "deco_rect": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "window_rect": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "geometry": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "name": "content",
+                    "window_icon_padding": -1,
+                    "window": null,
+                    "window_type": null,
+                    "nodes": [
+                        {
+                            "id": 108352941240880,
+                            "type": "workspace",
+                            "orientation": "vertical",
+                            "scratchpad_state": "none",
+                            "percent": 0.5,
+                            "urgent": false,
+                            "marks": [],
+                            "focused": false,
+                            "output": "DP2",
+                            "layout": "splitv",
+                            "workspace_layout": "default",
+                            "last_split_layout": "splitv",
+                            "border": "pixel",
+                            "current_border_width": -1,
+                            "rect": {
+                                "x": 3840,
+                                "y": 0,
+                                "width": 1440,
+                                "height": 2540
+                            },
+                            "deco_rect": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 0,
+                                "height": 0
+                            },
+                            "window_rect": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 0,
+                                "height": 0
+                            },
+                            "geometry": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 0,
+                                "height": 0
+                            },
+                            "name": "3:Terminal3",
+                            "window_icon_padding": -1,
+                            "num": 3,
+                            "gaps": {
+                                "inner": 5,
+                                "outer": 0,
+                                "top": 0,
+                                "right": 0,
+                                "bottom": 0,
+                                "left": 0
+                            },
+                            "window": null,
+                            "window_type": null,
+                            "nodes": [
+                                {
+                                    "id": 108352940775584,
+                                    "type": "con",
+                                    "orientation": "none",
+                                    "scratchpad_state": "none",
+                                    "percent": 1.0,
+                                    "urgent": false,
+                                    "marks": [
+                                        "scratchmusic"
+                                    ],
+                                    "focused": false,
+                                    "output": "DP2",
+                                    "layout": "splith",
+                                    "workspace_layout": "default",
+                                    "last_split_layout": "splith",
+                                    "border": "pixel",
+                                    "current_border_width": 5,
+                                    "rect": {
+                                        "x": 3840,
+                                        "y": 0,
+                                        "width": 1440,
+                                        "height": 2540
+                                    },
+                                    "deco_rect": {
+                                        "x": 0,
+                                        "y": 0,
+                                        "width": 0,
+                                        "height": 0
+                                    },
+                                    "window_rect": {
+                                        "x": 5,
+                                        "y": 5,
+                                        "width": 1430,
+                                        "height": 2530
+                                    },
+                                    "geometry": {
+                                        "x": 0,
+                                        "y": 0,
+                                        "width": 1516,
+                                        "height": 1239
+                                    },
+                                    "name": "scratchmusic",
+                                    "window_icon_padding": -1,
+                                    "window": 90177550,
+                                    "window_type": "normal",
+                                    "window_properties": {
+                                        "class": "kitty",
+                                        "instance": "kitty",
+                                        "machine": "42he-Infinitybook",
+                                        "title": "scratchmusic",
+                                        "transient_for": null
+                                    },
+                                    "nodes": [],
+                                    "floating_nodes": [],
+                                    "focus": [],
+                                    "fullscreen_mode": 0,
+                                    "sticky": false,
+                                    "floating": "user_off",
+                                    "swallows": []
+                                }
+                            ],
+                            "floating_nodes": [],
+                            "focus": [
+                                108352940775584
+                            ],
+                            "fullscreen_mode": 1,
+                            "sticky": false,
+                            "floating": "auto_off",
+                            "swallows": []
+                        },
+                        {
+                            "id": 108352940992544,
+                            "type": "workspace",
+                            "orientation": "vertical",
+                            "scratchpad_state": "none",
+                            "percent": 0.5,
+                            "urgent": false,
+                            "marks": [],
+                            "focused": false,
+                            "output": "DP2",
+                            "layout": "splitv",
+                            "workspace_layout": "default",
+                            "last_split_layout": "splitv",
+                            "border": "pixel",
+                            "current_border_width": -1,
+                            "rect": {
+                                "x": 3840,
+                                "y": 0,
+                                "width": 1440,
+                                "height": 2540
+                            },
+                            "deco_rect": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 0,
+                                "height": 0
+                            },
+                            "window_rect": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 0,
+                                "height": 0
+                            },
+                            "geometry": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 0,
+                                "height": 0
+                            },
+                            "name": "6:Terminal",
+                            "window_icon_padding": -1,
+                            "num": 6,
+                            "gaps": {
+                                "inner": 5,
+                                "outer": 0,
+                                "top": 0,
+                                "right": 0,
+                                "bottom": 0,
+                                "left": 0
+                            },
+                            "window": null,
+                            "window_type": null,
+                            "nodes": [
+                                {
+                                    "id": 108352941357456,
+                                    "type": "con",
+                                    "orientation": "none",
+                                    "scratchpad_state": "none",
+                                    "percent": 0.5,
+                                    "urgent": false,
+                                    "marks": [],
+                                    "focused": false,
+                                    "output": "DP2",
+                                    "layout": "splith",
+                                    "workspace_layout": "default",
+                                    "last_split_layout": "splith",
+                                    "border": "pixel",
+                                    "current_border_width": 5,
+                                    "rect": {
+                                        "x": 3850,
+                                        "y": 10,
+                                        "width": 1420,
+                                        "height": 1255
+                                    },
+                                    "deco_rect": {
+                                        "x": 0,
+                                        "y": 0,
+                                        "width": 0,
+                                        "height": 0
+                                    },
+                                    "window_rect": {
+                                        "x": 5,
+                                        "y": 5,
+                                        "width": 1410,
+                                        "height": 1245
+                                    },
+                                    "geometry": {
+                                        "x": 1,
+                                        "y": 1,
+                                        "width": 800,
+                                        "height": 600
+                                    },
+                                    "name": "k9s_dev_cluster",
+                                    "window_icon_padding": -1,
+                                    "window": 75497475,
+                                    "window_type": "normal",
+                                    "window_properties": {
+                                        "class": "Alacritty",
+                                        "instance": "Alacritty",
+                                        "machine": "42he-Infinitybook",
+                                        "title": "k9s_dev_cluster",
+                                        "transient_for": null
+                                    },
+                                    "nodes": [],
+                                    "floating_nodes": [],
+                                    "focus": [],
+                                    "fullscreen_mode": 0,
+                                    "sticky": false,
+                                    "floating": "auto_off",
+                                    "swallows": []
+                                },
+                                {
+                                    "id": 108352941390832,
+                                    "type": "con",
+                                    "orientation": "horizontal",
+                                    "scratchpad_state": "none",
+                                    "percent": 0.5,
+                                    "urgent": false,
+                                    "marks": [],
+                                    "focused": false,
+                                    "output": "DP2",
+                                    "layout": "splith",
+                                    "workspace_layout": "default",
+                                    "last_split_layout": "splith",
+                                    "border": "pixel",
+                                    "current_border_width": -1,
+                                    "rect": {
+                                        "x": 3840,
+                                        "y": 1270,
+                                        "width": 1440,
+                                        "height": 1270
+                                    },
+                                    "deco_rect": {
+                                        "x": 0,
+                                        "y": 0,
+                                        "width": 0,
+                                        "height": 0
+                                    },
+                                    "window_rect": {
+                                        "x": 0,
+                                        "y": 0,
+                                        "width": 0,
+                                        "height": 0
+                                    },
+                                    "geometry": {
+                                        "x": 0,
+                                        "y": 0,
+                                        "width": 0,
+                                        "height": 0
+                                    },
+                                    "name": null,
+                                    "window_icon_padding": -1,
+                                    "window": null,
+                                    "window_type": null,
+                                    "nodes": [
+                                        {
+                                            "id": 108352941343936,
+                                            "type": "con",
+                                            "orientation": "none",
+                                            "scratchpad_state": "none",
+                                            "percent": null,
+                                            "urgent": false,
+                                            "marks": [],
+                                            "focused": false,
+                                            "output": "DP2",
+                                            "layout": "splith",
+                                            "workspace_layout": "default",
+                                            "last_split_layout": "splith",
+                                            "border": "pixel",
+                                            "current_border_width": 5,
+                                            "rect": {
+                                                "x": 3850,
+                                                "y": 1275,
+                                                "width": 1420,
+                                                "height": 1255
+                                            },
+                                            "deco_rect": {
+                                                "x": 0,
+                                                "y": 0,
+                                                "width": 0,
+                                                "height": 0
+                                            },
+                                            "window_rect": {
+                                                "x": 5,
+                                                "y": 5,
+                                                "width": 1410,
+                                                "height": 1245
+                                            },
+                                            "geometry": {
+                                                "x": 1,
+                                                "y": 1,
+                                                "width": 800,
+                                                "height": 600
+                                            },
+                                            "name": "k9s_apps_cluster",
+                                            "window_icon_padding": -1,
+                                            "window": 77594627,
+                                            "window_type": "normal",
+                                            "window_properties": {
+                                                "class": "Alacritty",
+                                                "instance": "Alacritty",
+                                                "machine": "42he-Infinitybook",
+                                                "title": "k9s_apps_cluster",
+                                                "transient_for": null
+                                            },
+                                            "nodes": [],
+                                            "floating_nodes": [],
+                                            "focus": [],
+                                            "fullscreen_mode": 0,
+                                            "sticky": false,
+                                            "floating": "auto_off",
+                                            "swallows": []
+                                        }
+                                    ],
+                                    "floating_nodes": [],
+                                    "focus": [
+                                        108352941343936
+                                    ],
+                                    "fullscreen_mode": 0,
+                                    "sticky": false,
+                                    "floating": "auto_off",
+                                    "swallows": []
+                                }
+                            ],
+                            "floating_nodes": [],
+                            "focus": [
+                                108352941390832,
+                                108352941357456
+                            ],
+                            "fullscreen_mode": 0,
+                            "sticky": false,
+                            "floating": "auto_off",
+                            "swallows": []
+                        }
+                    ],
+                    "floating_nodes": [],
+                    "focus": [
+                        108352941240880,
+                        108352940992544
+                    ],
+                    "fullscreen_mode": 0,
+                    "sticky": false,
+                    "floating": "auto_off",
+                    "swallows": []
+                },
+                {
+                    "id": 108352941230512,
+                    "type": "dockarea",
+                    "orientation": "none",
+                    "scratchpad_state": "none",
+                    "percent": null,
+                    "urgent": false,
+                    "marks": [],
+                    "focused": false,
+                    "output": "DP2",
+                    "layout": "dockarea",
+                    "workspace_layout": "default",
+                    "last_split_layout": "splith",
+                    "border": "pixel",
+                    "current_border_width": -1,
+                    "rect": {
+                        "x": 3840,
+                        "y": 2540,
+                        "width": 1440,
+                        "height": 20
+                    },
+                    "deco_rect": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "window_rect": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "geometry": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "name": "bottomdock",
+                    "window_icon_padding": -1,
+                    "window": null,
+                    "window_type": null,
+                    "nodes": [
+                        {
+                            "id": 108352941313392,
+                            "type": "con",
+                            "orientation": "none",
+                            "scratchpad_state": "none",
+                            "percent": 1.0,
+                            "urgent": false,
+                            "marks": [],
+                            "focused": false,
+                            "output": "DP2",
+                            "layout": "splith",
+                            "workspace_layout": "default",
+                            "last_split_layout": "splith",
+                            "border": "pixel",
+                            "current_border_width": 5,
+                            "rect": {
+                                "x": 3840,
+                                "y": 2540,
+                                "width": 1440,
+                                "height": 20
+                            },
+                            "deco_rect": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 0,
+                                "height": 0
+                            },
+                            "window_rect": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 1440,
+                                "height": 20
+                            },
+                            "geometry": {
+                                "x": 3840,
+                                "y": 2540,
+                                "width": 1440,
+                                "height": 20
+                            },
+                            "name": null,
+                            "window_icon_padding": -1,
+                            "window": 29360129,
+                            "window_type": "unknown",
+                            "window_properties": {
+                                "class": "Polybar",
+                                "instance": "polybar",
+                                "transient_for": null
+                            },
+                            "nodes": [],
+                            "floating_nodes": [],
+                            "focus": [],
+                            "fullscreen_mode": 0,
+                            "sticky": true,
+                            "floating": "auto_off",
+                            "swallows": []
+                        }
+                    ],
+                    "floating_nodes": [],
+                    "focus": [
+                        108352941313392
+                    ],
+                    "fullscreen_mode": 0,
+                    "sticky": false,
+                    "floating": "auto_off",
+                    "swallows": [
+                        {
+                            "dock": 3,
+                            "insert_where": 2
+                        }
+                    ]
+                }
+            ],
+            "floating_nodes": [],
+            "focus": [
+                108352941227248,
+                108352941223840,
+                108352941230512
+            ],
+            "fullscreen_mode": 0,
+            "sticky": false,
+            "floating": "auto_off",
+            "swallows": []
+        },
+        {
+            "id": 108352941207232,
+            "type": "output",
+            "orientation": "none",
+            "scratchpad_state": "none",
+            "percent": 0.25,
+            "urgent": false,
+            "marks": [],
+            "focused": false,
+            "layout": "output",
+            "workspace_layout": "default",
+            "last_split_layout": "splith",
+            "border": "pixel",
+            "current_border_width": -1,
+            "rect": {
+                "x": 900,
+                "y": 1800,
+                "width": 1680,
+                "height": 1050
+            },
+            "deco_rect": {
+                "x": 0,
+                "y": 0,
+                "width": 0,
+                "height": 0
+            },
+            "window_rect": {
+                "x": 0,
+                "y": 0,
+                "width": 0,
+                "height": 0
+            },
+            "geometry": {
+                "x": 0,
+                "y": 0,
+                "width": 0,
+                "height": 0
+            },
+            "name": "eDP1",
+            "window_icon_padding": -1,
+            "window": null,
+            "window_type": null,
+            "nodes": [
+                {
+                    "id": 108352941210496,
+                    "type": "dockarea",
+                    "orientation": "none",
+                    "scratchpad_state": "none",
+                    "percent": null,
+                    "urgent": false,
+                    "marks": [],
+                    "focused": false,
+                    "output": "eDP1",
+                    "layout": "dockarea",
+                    "workspace_layout": "default",
+                    "last_split_layout": "splith",
+                    "border": "pixel",
+                    "current_border_width": -1,
+                    "rect": {
+                        "x": 900,
+                        "y": 1800,
+                        "width": 1680,
+                        "height": 0
+                    },
+                    "deco_rect": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "window_rect": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "geometry": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "name": "topdock",
+                    "window_icon_padding": -1,
+                    "window": null,
+                    "window_type": null,
+                    "nodes": [],
+                    "floating_nodes": [],
+                    "focus": [],
+                    "fullscreen_mode": 0,
+                    "sticky": false,
+                    "floating": "auto_off",
+                    "swallows": [
+                        {
+                            "dock": 2,
+                            "insert_where": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 108352941213904,
+                    "type": "con",
+                    "orientation": "horizontal",
+                    "scratchpad_state": "none",
+                    "percent": null,
+                    "urgent": false,
+                    "marks": [],
+                    "focused": false,
+                    "output": "eDP1",
+                    "layout": "splith",
+                    "workspace_layout": "default",
+                    "last_split_layout": "splith",
+                    "border": "pixel",
+                    "current_border_width": -1,
+                    "rect": {
+                        "x": 900,
+                        "y": 1800,
+                        "width": 1680,
+                        "height": 1030
+                    },
+                    "deco_rect": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "window_rect": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "geometry": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "name": "content",
+                    "window_icon_padding": -1,
+                    "window": null,
+                    "window_type": null,
+                    "nodes": [
+                        {
+                            "id": 108352941237280,
+                            "type": "workspace",
+                            "orientation": "horizontal",
+                            "scratchpad_state": "none",
+                            "percent": null,
+                            "urgent": false,
+                            "marks": [],
+                            "focused": false,
+                            "output": "eDP1",
+                            "layout": "splith",
+                            "workspace_layout": "default",
+                            "last_split_layout": "splith",
+                            "border": "pixel",
+                            "current_border_width": -1,
+                            "rect": {
+                                "x": 900,
+                                "y": 1800,
+                                "width": 1680,
+                                "height": 1030
+                            },
+                            "deco_rect": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 0,
+                                "height": 0
+                            },
+                            "window_rect": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 0,
+                                "height": 0
+                            },
+                            "geometry": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 0,
+                                "height": 0
+                            },
+                            "name": "1:Signal",
+                            "window_icon_padding": -1,
+                            "num": 1,
+                            "gaps": {
+                                "inner": 0,
+                                "outer": 0,
+                                "top": 0,
+                                "right": 0,
+                                "bottom": 0,
+                                "left": 0
+                            },
+                            "window": null,
+                            "window_type": null,
+                            "nodes": [
+                                {
+                                    "id": 108352941337056,
+                                    "type": "con",
+                                    "orientation": "none",
+                                    "scratchpad_state": "none",
+                                    "percent": 1.0,
+                                    "urgent": false,
+                                    "marks": [],
+                                    "focused": false,
+                                    "output": "eDP1",
+                                    "layout": "splith",
+                                    "workspace_layout": "default",
+                                    "last_split_layout": "splith",
+                                    "border": "pixel",
+                                    "current_border_width": 5,
+                                    "rect": {
+                                        "x": 900,
+                                        "y": 1800,
+                                        "width": 1680,
+                                        "height": 1030
+                                    },
+                                    "deco_rect": {
+                                        "x": 0,
+                                        "y": 0,
+                                        "width": 0,
+                                        "height": 0
+                                    },
+                                    "window_rect": {
+                                        "x": 5,
+                                        "y": 5,
+                                        "width": 1670,
+                                        "height": 1020
+                                    },
+                                    "geometry": {
+                                        "x": 905,
+                                        "y": 1805,
+                                        "width": 1670,
+                                        "height": 1020
+                                    },
+                                    "name": "Signal",
+                                    "window_icon_padding": -1,
+                                    "window": 54525956,
+                                    "window_type": "normal",
+                                    "window_properties": {
+                                        "class": "Signal",
+                                        "instance": "signal",
+                                        "window_role": "browser-window",
+                                        "machine": "42he-Infinitybook",
+                                        "title": "Signal",
+                                        "transient_for": null
+                                    },
+                                    "nodes": [],
+                                    "floating_nodes": [],
+                                    "focus": [],
+                                    "fullscreen_mode": 0,
+                                    "sticky": false,
+                                    "floating": "auto_off",
+                                    "swallows": []
+                                }
+                            ],
+                            "floating_nodes": [],
+                            "focus": [
+                                108352941337056
+                            ],
+                            "fullscreen_mode": 0,
+                            "sticky": false,
+                            "floating": "auto_off",
+                            "swallows": []
+                        },
+                        {
+                            "id": 108352941319104,
+                            "type": "workspace",
+                            "orientation": "horizontal",
+                            "scratchpad_state": "none",
+                            "percent": null,
+                            "urgent": false,
+                            "marks": [],
+                            "focused": false,
+                            "output": "eDP1",
+                            "layout": "splith",
+                            "workspace_layout": "default",
+                            "last_split_layout": "splith",
+                            "border": "pixel",
+                            "current_border_width": -1,
+                            "rect": {
+                                "x": 900,
+                                "y": 1800,
+                                "width": 1680,
+                                "height": 1030
+                            },
+                            "deco_rect": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 0,
+                                "height": 0
+                            },
+                            "window_rect": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 0,
+                                "height": 0
+                            },
+                            "geometry": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 0,
+                                "height": 0
+                            },
+                            "name": "2:Slack",
+                            "window_icon_padding": -1,
+                            "num": 2,
+                            "gaps": {
+                                "inner": 0,
+                                "outer": 0,
+                                "top": 0,
+                                "right": 0,
+                                "bottom": 0,
+                                "left": 0
+                            },
+                            "window": null,
+                            "window_type": null,
+                            "nodes": [
+                                {
+                                    "id": 108352941329088,
+                                    "type": "con",
+                                    "orientation": "none",
+                                    "scratchpad_state": "none",
+                                    "percent": 1.0,
+                                    "urgent": false,
+                                    "marks": [],
+                                    "focused": false,
+                                    "output": "eDP1",
+                                    "layout": "splith",
+                                    "workspace_layout": "default",
+                                    "last_split_layout": "splith",
+                                    "border": "pixel",
+                                    "current_border_width": 5,
+                                    "rect": {
+                                        "x": 900,
+                                        "y": 1800,
+                                        "width": 1680,
+                                        "height": 1030
+                                    },
+                                    "deco_rect": {
+                                        "x": 0,
+                                        "y": 0,
+                                        "width": 0,
+                                        "height": 0
+                                    },
+                                    "window_rect": {
+                                        "x": 5,
+                                        "y": 5,
+                                        "width": 1670,
+                                        "height": 1020
+                                    },
+                                    "geometry": {
+                                        "x": 1228,
+                                        "y": 1941,
+                                        "width": 1024,
+                                        "height": 768
+                                    },
+                                    "name": "Threads - 42he - Slack",
+                                    "window_icon_padding": -1,
+                                    "window": 44040196,
+                                    "window_type": "normal",
+                                    "window_properties": {
+                                        "class": "Slack",
+                                        "instance": "slack",
+                                        "window_role": "browser-window",
+                                        "machine": "42he-Infinitybook",
+                                        "title": "Threads - 42he - Slack",
+                                        "transient_for": null
+                                    },
+                                    "nodes": [],
+                                    "floating_nodes": [],
+                                    "focus": [],
+                                    "fullscreen_mode": 0,
+                                    "sticky": false,
+                                    "floating": "auto_off",
+                                    "swallows": []
+                                }
+                            ],
+                            "floating_nodes": [],
+                            "focus": [
+                                108352941329088
+                            ],
+                            "fullscreen_mode": 1,
+                            "sticky": false,
+                            "floating": "auto_off",
+                            "swallows": []
+                        }
+                    ],
+                    "floating_nodes": [],
+                    "focus": [
+                        108352941319104,
+                        108352941237280
+                    ],
+                    "fullscreen_mode": 0,
+                    "sticky": false,
+                    "floating": "auto_off",
+                    "swallows": []
+                },
+                {
+                    "id": 108352941217168,
+                    "type": "dockarea",
+                    "orientation": "none",
+                    "scratchpad_state": "none",
+                    "percent": null,
+                    "urgent": false,
+                    "marks": [],
+                    "focused": false,
+                    "output": "eDP1",
+                    "layout": "dockarea",
+                    "workspace_layout": "default",
+                    "last_split_layout": "splith",
+                    "border": "pixel",
+                    "current_border_width": -1,
+                    "rect": {
+                        "x": 900,
+                        "y": 2830,
+                        "width": 1680,
+                        "height": 20
+                    },
+                    "deco_rect": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "window_rect": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "geometry": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "name": "bottomdock",
+                    "window_icon_padding": -1,
+                    "window": null,
+                    "window_type": null,
+                    "nodes": [
+                        {
+                            "id": 108352941288416,
+                            "type": "con",
+                            "orientation": "none",
+                            "scratchpad_state": "none",
+                            "percent": 1.0,
+                            "urgent": false,
+                            "marks": [],
+                            "focused": false,
+                            "output": "eDP1",
+                            "layout": "splith",
+                            "workspace_layout": "default",
+                            "last_split_layout": "splith",
+                            "border": "pixel",
+                            "current_border_width": 5,
+                            "rect": {
+                                "x": 900,
+                                "y": 2830,
+                                "width": 1680,
+                                "height": 20
+                            },
+                            "deco_rect": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 0,
+                                "height": 0
+                            },
+                            "window_rect": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 1680,
+                                "height": 20
+                            },
+                            "geometry": {
+                                "x": 900,
+                                "y": 2830,
+                                "width": 1680,
+                                "height": 20
+                            },
+                            "name": null,
+                            "window_icon_padding": -1,
+                            "window": 27262977,
+                            "window_type": "unknown",
+                            "window_properties": {
+                                "class": "Polybar",
+                                "instance": "polybar",
+                                "transient_for": null
+                            },
+                            "nodes": [],
+                            "floating_nodes": [],
+                            "focus": [],
+                            "fullscreen_mode": 0,
+                            "sticky": true,
+                            "floating": "auto_off",
+                            "swallows": []
+                        }
+                    ],
+                    "floating_nodes": [],
+                    "focus": [
+                        108352941288416
+                    ],
+                    "fullscreen_mode": 0,
+                    "sticky": false,
+                    "floating": "auto_off",
+                    "swallows": [
+                        {
+                            "dock": 3,
+                            "insert_where": 2
+                        }
+                    ]
+                }
+            ],
+            "floating_nodes": [],
+            "focus": [
+                108352941213904,
+                108352941210496,
+                108352941217168
+            ],
+            "fullscreen_mode": 0,
+            "sticky": false,
+            "floating": "auto_off",
+            "swallows": []
+        },
+        {
+            "id": 108352941194032,
+            "type": "output",
+            "orientation": "none",
+            "scratchpad_state": "none",
+            "percent": 0.25,
+            "urgent": false,
+            "marks": [],
+            "focused": false,
+            "layout": "output",
+            "workspace_layout": "default",
+            "last_split_layout": "splith",
+            "border": "pixel",
+            "current_border_width": -1,
+            "rect": {
+                "x": 0,
+                "y": 200,
+                "width": 3840,
+                "height": 1600
+            },
+            "deco_rect": {
+                "x": 0,
+                "y": 0,
+                "width": 0,
+                "height": 0
+            },
+            "window_rect": {
+                "x": 0,
+                "y": 0,
+                "width": 0,
+                "height": 0
+            },
+            "geometry": {
+                "x": 0,
+                "y": 0,
+                "width": 0,
+                "height": 0
+            },
+            "name": "DP1",
+            "window_icon_padding": -1,
+            "window": null,
+            "window_type": null,
+            "nodes": [
+                {
+                    "id": 108352941197152,
+                    "type": "dockarea",
+                    "orientation": "none",
+                    "scratchpad_state": "none",
+                    "percent": null,
+                    "urgent": false,
+                    "marks": [],
+                    "focused": false,
+                    "output": "DP1",
+                    "layout": "dockarea",
+                    "workspace_layout": "default",
+                    "last_split_layout": "splith",
+                    "border": "pixel",
+                    "current_border_width": -1,
+                    "rect": {
+                        "x": 0,
+                        "y": 200,
+                        "width": 3840,
+                        "height": 0
+                    },
+                    "deco_rect": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "window_rect": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "geometry": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "name": "topdock",
+                    "window_icon_padding": -1,
+                    "window": null,
+                    "window_type": null,
+                    "nodes": [],
+                    "floating_nodes": [],
+                    "focus": [],
+                    "fullscreen_mode": 0,
+                    "sticky": false,
+                    "floating": "auto_off",
+                    "swallows": [
+                        {
+                            "dock": 2,
+                            "insert_where": 2
+                        }
+                    ]
+                },
+                {
+                    "id": 108352941200560,
+                    "type": "con",
+                    "orientation": "horizontal",
+                    "scratchpad_state": "none",
+                    "percent": null,
+                    "urgent": false,
+                    "marks": [],
+                    "focused": false,
+                    "output": "DP1",
+                    "layout": "splith",
+                    "workspace_layout": "default",
+                    "last_split_layout": "splith",
+                    "border": "pixel",
+                    "current_border_width": -1,
+                    "rect": {
+                        "x": 0,
+                        "y": 200,
+                        "width": 3840,
+                        "height": 1580
+                    },
+                    "deco_rect": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "window_rect": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "geometry": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "name": "content",
+                    "window_icon_padding": -1,
+                    "window": null,
+                    "window_type": null,
+                    "nodes": [
+                        {
+                            "id": 108352941428944,
+                            "type": "workspace",
+                            "orientation": "horizontal",
+                            "scratchpad_state": "none",
+                            "percent": 0.5,
+                            "urgent": false,
+                            "marks": [],
+                            "focused": false,
+                            "output": "DP1",
+                            "layout": "splith",
+                            "workspace_layout": "default",
+                            "last_split_layout": "splith",
+                            "border": "pixel",
+                            "current_border_width": -1,
+                            "rect": {
+                                "x": 0,
+                                "y": 200,
+                                "width": 3840,
+                                "height": 1580
+                            },
+                            "deco_rect": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 0,
+                                "height": 0
+                            },
+                            "window_rect": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 0,
+                                "height": 0
+                            },
+                            "geometry": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 0,
+                                "height": 0
+                            },
+                            "name": "4:Editor",
+                            "window_icon_padding": -1,
+                            "num": 4,
+                            "gaps": {
+                                "inner": 5,
+                                "outer": 0,
+                                "top": 0,
+                                "right": 0,
+                                "bottom": 0,
+                                "left": 0
+                            },
+                            "window": null,
+                            "window_type": null,
+                            "nodes": [
+                                {
+                                    "id": 108352941442208,
+                                    "type": "con",
+                                    "orientation": "vertical",
+                                    "scratchpad_state": "none",
+                                    "percent": 0.8,
+                                    "urgent": false,
+                                    "marks": [],
+                                    "focused": false,
+                                    "output": "DP1",
+                                    "layout": "splitv",
+                                    "workspace_layout": "default",
+                                    "last_split_layout": "splitv",
+                                    "border": "pixel",
+                                    "current_border_width": -1,
+                                    "rect": {
+                                        "x": 0,
+                                        "y": 200,
+                                        "width": 3072,
+                                        "height": 1580
+                                    },
+                                    "deco_rect": {
+                                        "x": 0,
+                                        "y": 0,
+                                        "width": 0,
+                                        "height": 0
+                                    },
+                                    "window_rect": {
+                                        "x": 0,
+                                        "y": 0,
+                                        "width": 0,
+                                        "height": 0
+                                    },
+                                    "geometry": {
+                                        "x": 0,
+                                        "y": 0,
+                                        "width": 0,
+                                        "height": 0
+                                    },
+                                    "name": null,
+                                    "window_icon_padding": -1,
+                                    "window": null,
+                                    "window_type": null,
+                                    "nodes": [
+                                        {
+                                            "id": 108352940993312,
+                                            "type": "con",
+                                            "orientation": "horizontal",
+                                            "scratchpad_state": "none",
+                                            "percent": 0.8,
+                                            "urgent": false,
+                                            "marks": [],
+                                            "focused": false,
+                                            "output": "DP1",
+                                            "layout": "splith",
+                                            "workspace_layout": "default",
+                                            "last_split_layout": "splith",
+                                            "border": "pixel",
+                                            "current_border_width": -1,
+                                            "rect": {
+                                                "x": 0,
+                                                "y": 200,
+                                                "width": 3072,
+                                                "height": 1264
+                                            },
+                                            "deco_rect": {
+                                                "x": 0,
+                                                "y": 0,
+                                                "width": 0,
+                                                "height": 0
+                                            },
+                                            "window_rect": {
+                                                "x": 0,
+                                                "y": 0,
+                                                "width": 0,
+                                                "height": 0
+                                            },
+                                            "geometry": {
+                                                "x": 0,
+                                                "y": 0,
+                                                "width": 0,
+                                                "height": 0
+                                            },
+                                            "name": null,
+                                            "window_icon_padding": -1,
+                                            "window": null,
+                                            "window_type": null,
+                                            "nodes": [
+                                                {
+                                                    "id": 108352941142272,
+                                                    "type": "con",
+                                                    "orientation": "none",
+                                                    "scratchpad_state": "none",
+                                                    "percent": 1.0,
+                                                    "urgent": false,
+                                                    "marks": [],
+                                                    "focused": false,
+                                                    "output": "DP1",
+                                                    "layout": "splith",
+                                                    "workspace_layout": "default",
+                                                    "last_split_layout": "splith",
+                                                    "border": "pixel",
+                                                    "current_border_width": 5,
+                                                    "rect": {
+                                                        "x": 10,
+                                                        "y": 210,
+                                                        "width": 3057,
+                                                        "height": 1249
+                                                    },
+                                                    "deco_rect": {
+                                                        "x": 0,
+                                                        "y": 0,
+                                                        "width": 0,
+                                                        "height": 0
+                                                    },
+                                                    "window_rect": {
+                                                        "x": 5,
+                                                        "y": 5,
+                                                        "width": 3047,
+                                                        "height": 1239
+                                                    },
+                                                    "geometry": {
+                                                        "x": 0,
+                                                        "y": 0,
+                                                        "width": 2874,
+                                                        "height": 1239
+                                                    },
+                                                    "name": "workspace_coding",
+                                                    "window_icon_padding": -1,
+                                                    "window": 94371854,
+                                                    "window_type": "normal",
+                                                    "window_properties": {
+                                                        "class": "kitty",
+                                                        "instance": "kitty",
+                                                        "machine": "42he-Infinitybook",
+                                                        "title": "workspace_coding",
+                                                        "transient_for": null
+                                                    },
+                                                    "nodes": [],
+                                                    "floating_nodes": [],
+                                                    "focus": [],
+                                                    "fullscreen_mode": 0,
+                                                    "sticky": false,
+                                                    "floating": "auto_off",
+                                                    "swallows": []
+                                                }
+                                            ],
+                                            "floating_nodes": [],
+                                            "focus": [
+                                                108352941142272
+                                            ],
+                                            "fullscreen_mode": 0,
+                                            "sticky": false,
+                                            "floating": "auto_off",
+                                            "swallows": []
+                                        },
+                                        {
+                                            "id": 108352941420352,
+                                            "type": "con",
+                                            "orientation": "horizontal",
+                                            "scratchpad_state": "none",
+                                            "percent": 0.2,
+                                            "urgent": false,
+                                            "marks": [],
+                                            "focused": false,
+                                            "output": "DP1",
+                                            "layout": "splith",
+                                            "workspace_layout": "default",
+                                            "last_split_layout": "splith",
+                                            "border": "pixel",
+                                            "current_border_width": -1,
+                                            "rect": {
+                                                "x": 0,
+                                                "y": 1464,
+                                                "width": 3072,
+                                                "height": 316
+                                            },
+                                            "deco_rect": {
+                                                "x": 0,
+                                                "y": 0,
+                                                "width": 0,
+                                                "height": 0
+                                            },
+                                            "window_rect": {
+                                                "x": 0,
+                                                "y": 0,
+                                                "width": 0,
+                                                "height": 0
+                                            },
+                                            "geometry": {
+                                                "x": 0,
+                                                "y": 0,
+                                                "width": 0,
+                                                "height": 0
+                                            },
+                                            "name": null,
+                                            "window_icon_padding": -1,
+                                            "window": null,
+                                            "window_type": null,
+                                            "nodes": [
+                                                {
+                                                    "id": 108352941472832,
+                                                    "type": "con",
+                                                    "orientation": "none",
+                                                    "scratchpad_state": "none",
+                                                    "percent": 1.0,
+                                                    "urgent": false,
+                                                    "marks": [],
+                                                    "focused": true,
+                                                    "output": "DP1",
+                                                    "layout": "splith",
+                                                    "workspace_layout": "default",
+                                                    "last_split_layout": "splith",
+                                                    "border": "pixel",
+                                                    "current_border_width": 5,
+                                                    "rect": {
+                                                        "x": 10,
+                                                        "y": 1469,
+                                                        "width": 3057,
+                                                        "height": 301
+                                                    },
+                                                    "deco_rect": {
+                                                        "x": 0,
+                                                        "y": 0,
+                                                        "width": 0,
+                                                        "height": 0
+                                                    },
+                                                    "window_rect": {
+                                                        "x": 5,
+                                                        "y": 5,
+                                                        "width": 3047,
+                                                        "height": 291
+                                                    },
+                                                    "geometry": {
+                                                        "x": 0,
+                                                        "y": 0,
+                                                        "width": 3830,
+                                                        "height": 1570
+                                                    },
+                                                    "name": "terminal_coding",
+                                                    "window_icon_padding": -1,
+                                                    "window": 96469006,
+                                                    "window_type": "normal",
+                                                    "window_properties": {
+                                                        "class": "kitty",
+                                                        "instance": "kitty",
+                                                        "machine": "42he-Infinitybook",
+                                                        "title": "terminal_coding",
+                                                        "transient_for": null
+                                                    },
+                                                    "nodes": [],
+                                                    "floating_nodes": [],
+                                                    "focus": [],
+                                                    "fullscreen_mode": 0,
+                                                    "sticky": false,
+                                                    "floating": "auto_off",
+                                                    "swallows": []
+                                                }
+                                            ],
+                                            "floating_nodes": [],
+                                            "focus": [
+                                                108352941472832
+                                            ],
+                                            "fullscreen_mode": 0,
+                                            "sticky": false,
+                                            "floating": "auto_off",
+                                            "swallows": []
+                                        }
+                                    ],
+                                    "floating_nodes": [],
+                                    "focus": [
+                                        108352941420352,
+                                        108352940993312
+                                    ],
+                                    "fullscreen_mode": 0,
+                                    "sticky": false,
+                                    "floating": "auto_off",
+                                    "swallows": []
+                                },
+                                {
+                                    "id": 108352941473312,
+                                    "type": "con",
+                                    "orientation": "vertical",
+                                    "scratchpad_state": "none",
+                                    "percent": 0.2,
+                                    "urgent": false,
+                                    "marks": [],
+                                    "focused": false,
+                                    "output": "DP1",
+                                    "layout": "splitv",
+                                    "workspace_layout": "default",
+                                    "last_split_layout": "splitv",
+                                    "border": "pixel",
+                                    "current_border_width": -1,
+                                    "rect": {
+                                        "x": 3072,
+                                        "y": 200,
+                                        "width": 768,
+                                        "height": 1580
+                                    },
+                                    "deco_rect": {
+                                        "x": 0,
+                                        "y": 0,
+                                        "width": 0,
+                                        "height": 0
+                                    },
+                                    "window_rect": {
+                                        "x": 0,
+                                        "y": 0,
+                                        "width": 0,
+                                        "height": 0
+                                    },
+                                    "geometry": {
+                                        "x": 0,
+                                        "y": 0,
+                                        "width": 0,
+                                        "height": 0
+                                    },
+                                    "name": null,
+                                    "window_icon_padding": -1,
+                                    "window": null,
+                                    "window_type": null,
+                                    "nodes": [
+                                        {
+                                            "id": 108352941584144,
+                                            "type": "con",
+                                            "orientation": "none",
+                                            "scratchpad_state": "none",
+                                            "percent": 1.0,
+                                            "urgent": false,
+                                            "marks": [],
+                                            "focused": false,
+                                            "output": "DP1",
+                                            "layout": "splith",
+                                            "workspace_layout": "default",
+                                            "last_split_layout": "splith",
+                                            "border": "pixel",
+                                            "current_border_width": 5,
+                                            "rect": {
+                                                "x": 3077,
+                                                "y": 210,
+                                                "width": 753,
+                                                "height": 1560
+                                            },
+                                            "deco_rect": {
+                                                "x": 0,
+                                                "y": 0,
+                                                "width": 0,
+                                                "height": 0
+                                            },
+                                            "window_rect": {
+                                                "x": 5,
+                                                "y": 5,
+                                                "width": 743,
+                                                "height": 1550
+                                            },
+                                            "geometry": {
+                                                "x": 0,
+                                                "y": 0,
+                                                "width": 2874,
+                                                "height": 1239
+                                            },
+                                            "name": "lazygit_coding",
+                                            "window_icon_padding": -1,
+                                            "window": 92274702,
+                                            "window_type": "normal",
+                                            "window_properties": {
+                                                "class": "kitty",
+                                                "instance": "kitty",
+                                                "machine": "42he-Infinitybook",
+                                                "title": "lazygit_coding",
+                                                "transient_for": null
+                                            },
+                                            "nodes": [],
+                                            "floating_nodes": [],
+                                            "focus": [],
+                                            "fullscreen_mode": 0,
+                                            "sticky": false,
+                                            "floating": "auto_off",
+                                            "swallows": []
+                                        }
+                                    ],
+                                    "floating_nodes": [],
+                                    "focus": [
+                                        108352941584144
+                                    ],
+                                    "fullscreen_mode": 0,
+                                    "sticky": false,
+                                    "floating": "auto_off",
+                                    "swallows": []
+                                }
+                            ],
+                            "floating_nodes": [],
+                            "focus": [
+                                108352941442208,
+                                108352941473312
+                            ],
+                            "fullscreen_mode": 1,
+                            "sticky": false,
+                            "floating": "auto_off",
+                            "swallows": []
+                        },
+                        {
+                            "id": 108352941298080,
+                            "type": "workspace",
+                            "orientation": "horizontal",
+                            "scratchpad_state": "none",
+                            "percent": 0.5,
+                            "urgent": false,
+                            "marks": [],
+                            "focused": false,
+                            "output": "DP1",
+                            "layout": "splith",
+                            "workspace_layout": "default",
+                            "last_split_layout": "splith",
+                            "border": "pixel",
+                            "current_border_width": -1,
+                            "rect": {
+                                "x": 0,
+                                "y": 200,
+                                "width": 3840,
+                                "height": 1580
+                            },
+                            "deco_rect": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 0,
+                                "height": 0
+                            },
+                            "window_rect": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 0,
+                                "height": 0
+                            },
+                            "geometry": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 0,
+                                "height": 0
+                            },
+                            "name": "5:Main",
+                            "window_icon_padding": -1,
+                            "num": 5,
+                            "gaps": {
+                                "inner": 5,
+                                "outer": 0,
+                                "top": 0,
+                                "right": 0,
+                                "bottom": 0,
+                                "left": 0
+                            },
+                            "window": null,
+                            "window_type": null,
+                            "nodes": [
+                                {
+                                    "id": 108352941323536,
+                                    "type": "con",
+                                    "orientation": "none",
+                                    "scratchpad_state": "none",
+                                    "percent": 1.0,
+                                    "urgent": false,
+                                    "marks": [],
+                                    "focused": false,
+                                    "output": "DP1",
+                                    "layout": "splith",
+                                    "workspace_layout": "default",
+                                    "last_split_layout": "splith",
+                                    "border": "pixel",
+                                    "current_border_width": 5,
+                                    "rect": {
+                                        "x": 0,
+                                        "y": 200,
+                                        "width": 3840,
+                                        "height": 1580
+                                    },
+                                    "deco_rect": {
+                                        "x": 0,
+                                        "y": 0,
+                                        "width": 0,
+                                        "height": 0
+                                    },
+                                    "window_rect": {
+                                        "x": 5,
+                                        "y": 5,
+                                        "width": 3830,
+                                        "height": 1570
+                                    },
+                                    "geometry": {
+                                        "x": 0,
+                                        "y": 0,
+                                        "width": 1056,
+                                        "height": 1074
+                                    },
+                                    "name": "i3ipc-python/i3ipc/con.py at master \u00b7 altdesktop/i3ipc-python \u2013 Ablaze Floorp",
+                                    "window_icon_padding": -1,
+                                    "window": 41943083,
+                                    "window_type": "normal",
+                                    "window_properties": {
+                                        "class": "floorp",
+                                        "instance": "Navigator",
+                                        "window_role": "browser",
+                                        "machine": "42he-Infinitybook",
+                                        "title": "i3ipc-python/i3ipc/con.py at master \u00b7 altdesktop/i3ipc-python \u2013 Ablaze Floorp",
+                                        "transient_for": null
+                                    },
+                                    "nodes": [],
+                                    "floating_nodes": [],
+                                    "focus": [],
+                                    "fullscreen_mode": 0,
+                                    "sticky": false,
+                                    "floating": "auto_off",
+                                    "swallows": []
+                                }
+                            ],
+                            "floating_nodes": [],
+                            "focus": [
+                                108352941323536
+                            ],
+                            "fullscreen_mode": 0,
+                            "sticky": false,
+                            "floating": "auto_off",
+                            "swallows": []
+                        }
+                    ],
+                    "floating_nodes": [],
+                    "focus": [
+                        108352941428944,
+                        108352941298080
+                    ],
+                    "fullscreen_mode": 0,
+                    "sticky": false,
+                    "floating": "auto_off",
+                    "swallows": []
+                },
+                {
+                    "id": 108352941203824,
+                    "type": "dockarea",
+                    "orientation": "none",
+                    "scratchpad_state": "none",
+                    "percent": null,
+                    "urgent": false,
+                    "marks": [],
+                    "focused": false,
+                    "output": "DP1",
+                    "layout": "dockarea",
+                    "workspace_layout": "default",
+                    "last_split_layout": "splith",
+                    "border": "pixel",
+                    "current_border_width": -1,
+                    "rect": {
+                        "x": 0,
+                        "y": 1780,
+                        "width": 3840,
+                        "height": 20
+                    },
+                    "deco_rect": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "window_rect": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "geometry": {
+                        "x": 0,
+                        "y": 0,
+                        "width": 0,
+                        "height": 0
+                    },
+                    "name": "bottomdock",
+                    "window_icon_padding": -1,
+                    "window": null,
+                    "window_type": null,
+                    "nodes": [
+                        {
+                            "id": 108352941311808,
+                            "type": "con",
+                            "orientation": "none",
+                            "scratchpad_state": "none",
+                            "percent": 1.0,
+                            "urgent": false,
+                            "marks": [],
+                            "focused": false,
+                            "output": "DP1",
+                            "layout": "splith",
+                            "workspace_layout": "default",
+                            "last_split_layout": "splith",
+                            "border": "pixel",
+                            "current_border_width": 5,
+                            "rect": {
+                                "x": 0,
+                                "y": 1780,
+                                "width": 3840,
+                                "height": 20
+                            },
+                            "deco_rect": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 0,
+                                "height": 0
+                            },
+                            "window_rect": {
+                                "x": 0,
+                                "y": 0,
+                                "width": 3840,
+                                "height": 20
+                            },
+                            "geometry": {
+                                "x": 0,
+                                "y": 1780,
+                                "width": 3840,
+                                "height": 20
+                            },
+                            "name": null,
+                            "window_icon_padding": -1,
+                            "window": 31457281,
+                            "window_type": "unknown",
+                            "window_properties": {
+                                "class": "Polybar",
+                                "instance": "polybar",
+                                "transient_for": null
+                            },
+                            "nodes": [],
+                            "floating_nodes": [],
+                            "focus": [],
+                            "fullscreen_mode": 0,
+                            "sticky": true,
+                            "floating": "auto_off",
+                            "swallows": []
+                        }
+                    ],
+                    "floating_nodes": [],
+                    "focus": [
+                        108352941311808
+                    ],
+                    "fullscreen_mode": 0,
+                    "sticky": false,
+                    "floating": "auto_off",
+                    "swallows": [
+                        {
+                            "dock": 3,
+                            "insert_where": 2
+                        }
+                    ]
+                }
+            ],
+            "floating_nodes": [],
+            "focus": [
+                108352941200560,
+                108352941197152,
+                108352941203824
+            ],
+            "fullscreen_mode": 0,
+            "sticky": false,
+            "floating": "auto_off",
+            "swallows": []
+        }
+    ],
+    "floating_nodes": [],
+    "focus": [
+        108352941194032,
+        108352941207232,
+        108352941220576,
+        108352941150784
+    ],
+    "fullscreen_mode": 0,
+    "sticky": false,
+    "floating": "auto_off",
+    "swallows": []
+}
